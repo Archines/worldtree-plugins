@@ -1,8 +1,8 @@
 {
   "name": "worldtree",
   "displayName": "WorldTree",
-  "version": "1.0.0",
-  "description": "WorldTree（社内のナレッジ・議事録・タスク・意思決定を育てる企業 OS）に Claude を接続し、会社固有の文脈を踏まえて調べもの・相談・タスク管理を進めるプラグイン。WorldTree への記録は、頼まれたときか了承を得たときだけ行う。",
+  "version": "1.1.0",
+  "description": "WorldTree（社内のナレッジ・議事録・タスク・意思決定を育てる企業 OS）に Claude を接続し、会社固有の文脈を踏まえて調べもの・相談・タスク管理を進めるプラグイン。閲覧が許可された LINE WORKS・LINE の会話から案件の経緯も確認できる。WorldTree への記録は、頼まれたときか了承を得たときだけ行う。",
   "author": {
     "name": "Archines Inc.",
     "url": "https://archines.co.jp"
@@ -14,5 +14,5 @@
   "supportUrl": "https://worldtree.archines.co.jp/contact",
   "repository": "https://github.com/Archines/worldtree-plugins",
   "license": "MIT",
-  "keywords": ["knowledge-base", "worldtree", "tasks", "decisions", "mcp"]
+  "keywords": ["knowledge-base", "worldtree", "tasks", "decisions", "line-works", "conversations", "mcp"]
 }
