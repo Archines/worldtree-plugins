@@ -9,7 +9,7 @@
     {
       "name": "worldtree",
       "source": "./worldtree",
-      "description": "Connect Claude to WorldTree and work with your company's knowledge, meeting notes, tasks, and decisions.",
+      "description": "Connect Claude to WorldTree and work with your company's knowledge, meeting notes, tasks, decisions, and authorized project conversations.",
       "category": "productivity",
       "homepage": "https://worldtree.archines.co.jp/connectors/worldtree",
       "repository": "https://github.com/Archines/worldtree-plugins",

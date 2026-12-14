@@ -3,7 +3,7 @@
 Connect your AI assistant to [WorldTree](https://worldtree.archines.co.jp/connectors/worldtree), the company knowledge OS by Archines Inc.
 This repository provides two open-format building blocks that work with most AI assistants, including Claude, ChatGPT, and Codex:
 
-- **A remote MCP server** (Streamable HTTP, OAuth 2.1) for your company's knowledge, meeting notes, tasks, and decisions in WorldTree.
+- **A remote MCP server** (Streamable HTTP, OAuth 2.1) for your company's knowledge, meeting notes, tasks, decisions, and authorized project conversations in WorldTree.
 - **An Agent Skill** (`SKILL.md` with reference files) that lets the assistant answer with your company's own context.
 
 The assistant writes to WorldTree only when you ask or agree. Decisions, knowledge, and skill candidates it proposes are saved as pending sprouts that a person approves in WorldTree; articles, tasks, and confirmed decisions you explicitly ask for are saved right away.
@@ -79,6 +79,7 @@ claude.ai のコネクタで WorldTree をすでに追加している場合、Cl
 - 「うちの経費精算のルールを教えて」— 社内の記事を検索し、出典の記事へのリンクを添えて答えます。
 - 「今週が期限の自分のタスクを一覧にして」— 自分が作成または担当している未完了タスクを期限順にまとめます。
 - 「先週の定例の議事録をもとに、次の打ち合わせの準備をして」— 議事録・関連タスク・過去の決定を横断して準備します。
+- 「LINE WORKS のこのグループはどの案件？ 先週の納期の話も確認して」— [WorldTree に取り込んだ会話](worldtree/README.md#グループの会話と案件を確認する)から、閲覧が許可された案件と発言の出典を示します。
 - 「いま決まったことを、承認待ちの意思決定として WorldTree に残して」— 承認待ちの「芽」として記録し、WorldTree の画面で人が確定するまで検索には出ません。
 
 ## 必要なもの

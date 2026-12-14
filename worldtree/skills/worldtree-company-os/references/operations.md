@@ -15,6 +15,7 @@
 
 ## タスク・案件
 
+- 案件の進捗をグループのやり取りと照合する場合や、会話から関連案件を調べる場合は[会話の検索と案件の確認](conversations.md)に従う。
 - `worldtree_list_projects` で対象を解決し、`worldtree_list_tasks` で重複・現状を確認する。`worldtree_list_my_tasks` は自分が作成または担当する未完了タスクであり、担当分だけの一覧ではない。
 - `worldtree_create_task` は projectId を省略すると既定プロジェクト「一般」に入る。適切な案件があれば紐付けるが、機密性や文脈が曖昧な場合に安易に一般へ入れない。
 - 担当者は `worldtree_search_users` / `worldtree_list_users` で本人を確実に解決し、`worldtree_assign_task` を使う。曖昧な名前は確認する。`worldtree_bulk_assign_tasks` は最大 100 件で、各件の結果を確認する。
